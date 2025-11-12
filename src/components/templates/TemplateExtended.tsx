@@ -1,0 +1,56 @@
+import { createSimpleTemplate } from "./templateUtils";
+
+// Regional Indian Templates (50 additional templates)
+export const TemplateAssameseTraditional = createSimpleTemplate({ id: "template-assamese-traditional", bgGradient: "bg-gradient-to-br from-yellow-50 to-amber-50", borderColor: "border-yellow-600", textColor: "text-yellow-700", emoji: "🎋" });
+export const TemplateSindhiVibrant = createSimpleTemplate({ id: "template-sindhi-vibrant", bgGradient: "bg-gradient-to-br from-red-50 to-pink-50", borderColor: "border-red-500", textColor: "text-red-700", emoji: "🪷" });
+export const TemplateGoanCoastal = createSimpleTemplate({ id: "template-goan-coastal", bgGradient: "bg-gradient-to-br from-cyan-50 to-blue-50", borderColor: "border-cyan-500", textColor: "text-cyan-700", emoji: "🏖️" });
+export const TemplateHimalayanSerene = createSimpleTemplate({ id: "template-himalayan-serene", bgGradient: "bg-gradient-to-br from-blue-50 to-sky-50", borderColor: "border-blue-400", textColor: "text-blue-700", emoji: "⛰️" });
+export const TemplateMysoreRoyal = createSimpleTemplate({ id: "template-mysore-royal", bgGradient: "bg-gradient-to-br from-yellow-50 to-amber-50", borderColor: "border-amber-600", textColor: "text-amber-800", emoji: "🏛️" });
+export const TemplateKolkataCultural = createSimpleTemplate({ id: "template-kolkata-cultural", bgGradient: "bg-gradient-to-br from-purple-50 to-pink-50", borderColor: "border-purple-500", textColor: "text-purple-700", emoji: "🎨" });
+export const TemplateChennaiClassic = createSimpleTemplate({ id: "template-chennai-classic", bgGradient: "bg-gradient-to-br from-orange-50 to-red-50", borderColor: "border-orange-500", textColor: "text-orange-700", emoji: "🛕" });
+export const TemplateAhmedabadHeritage = createSimpleTemplate({ id: "template-ahmedabad-heritage", bgGradient: "bg-gradient-to-br from-orange-50 to-yellow-50", borderColor: "border-orange-600", textColor: "text-orange-800", emoji: "🕌" });
+export const TemplateJaipurPink = createSimpleTemplate({ id: "template-jaipur-pink", bgGradient: "bg-gradient-to-br from-pink-50 to-rose-50", borderColor: "border-pink-500", textColor: "text-pink-700", emoji: "🌸" });
+export const TemplateVaranasiSpiritual = createSimpleTemplate({ id: "template-varanasi-spiritual", bgGradient: "bg-gradient-to-br from-orange-50 to-amber-50", borderColor: "border-orange-600", textColor: "text-orange-800", emoji: "🪔" });
+export const TemplateLucknowNawabi = createSimpleTemplate({ id: "template-lucknow-nawabi", bgGradient: "bg-gradient-to-br from-purple-50 to-pink-50", borderColor: "border-purple-600", textColor: "text-purple-800", emoji: "👑" });
+export const TemplateUdaipurLake = createSimpleTemplate({ id: "template-udaipur-lake", bgGradient: "bg-gradient-to-br from-blue-50 to-indigo-50", borderColor: "border-blue-500", textColor: "text-blue-700", emoji: "🏰" });
+export const TemplateAmritsarGolden = createSimpleTemplate({ id: "template-amritsar-golden", bgGradient: "bg-gradient-to-br from-yellow-50 to-amber-50", borderColor: "border-yellow-600", textColor: "text-yellow-800", emoji: "🏛️" });
+
+// Floral Templates
+export const TemplateOrchidElegant = createSimpleTemplate({ id: "template-orchid-elegant", bgGradient: "bg-gradient-to-br from-purple-50 to-pink-50", borderColor: "border-purple-400", textColor: "text-purple-700", emoji: "🌺" });
+export const TemplateLotusPure = createSimpleTemplate({ id: "template-lotus-pure", bgGradient: "bg-gradient-to-br from-pink-50 to-rose-50", borderColor: "border-pink-400", textColor: "text-pink-700", emoji: "🪷" });
+export const TemplateJasmineWhite = createSimpleTemplate({ id: "template-jasmine-white", bgGradient: "bg-gradient-to-br from-gray-50 to-slate-50", borderColor: "border-gray-400", textColor: "text-gray-700", emoji: "🤍" });
+export const TemplateMarigoldFestive = createSimpleTemplate({ id: "template-marigold-festive", bgGradient: "bg-gradient-to-br from-yellow-50 to-orange-50", borderColor: "border-yellow-500", textColor: "text-yellow-700", emoji: "🌼" });
+export const TemplateRoseRomance = createSimpleTemplate({ id: "template-rose-romance", bgGradient: "bg-gradient-to-br from-rose-50 to-pink-50", borderColor: "border-rose-500", textColor: "text-rose-700", emoji: "🌹" });
+export const TemplateMagnoliaGrace = createSimpleTemplate({ id: "template-magnolia-grace", bgGradient: "bg-gradient-to-br from-pink-50 to-purple-50", borderColor: "border-pink-400", textColor: "text-pink-700", emoji: "🌸" });
+export const TemplateCherryBlossom = createSimpleTemplate({ id: "template-cherry-blossom", bgGradient: "bg-gradient-to-br from-pink-100 to-rose-100", borderColor: "border-pink-500", textColor: "text-pink-700", emoji: "🌸" });
+export const TemplateSunflowerBright = createSimpleTemplate({ id: "template-sunflower-bright", bgGradient: "bg-gradient-to-br from-yellow-50 to-amber-50", borderColor: "border-yellow-600", textColor: "text-yellow-800", emoji: "🌻" });
+export const TemplateTulipSpring = createSimpleTemplate({ id: "template-tulip-spring", bgGradient: "bg-gradient-to-br from-pink-50 to-red-50", borderColor: "border-pink-500", textColor: "text-pink-700", emoji: "🌷" });
+export const TemplateDahliaVibrant = createSimpleTemplate({ id: "template-dahlia-vibrant", bgGradient: "bg-gradient-to-br from-orange-50 to-yellow-50", borderColor: "border-orange-500", textColor: "text-orange-700", emoji: "🌼" });
+export const TemplateIrisRoyal = createSimpleTemplate({ id: "template-iris-royal", bgGradient: "bg-gradient-to-br from-purple-50 to-indigo-50", borderColor: "border-purple-600", textColor: "text-purple-800", emoji: "💜" });
+export const TemplateCarnationSoft = createSimpleTemplate({ id: "template-carnation-soft", bgGradient: "bg-gradient-to-br from-pink-50 to-rose-50", borderColor: "border-pink-400", textColor: "text-pink-600", emoji: "🌸" });
+export const TemplatePeonyLuxury = createSimpleTemplate({ id: "template-peony-luxury", bgGradient: "bg-gradient-to-br from-rose-50 to-pink-50", borderColor: "border-rose-600", textColor: "text-rose-800", emoji: "🌺" });
+export const TemplateHibiscusTropical = createSimpleTemplate({ id: "template-hibiscus-tropical", bgGradient: "bg-gradient-to-br from-red-50 to-orange-50", borderColor: "border-red-500", textColor: "text-red-700", emoji: "🌺" });
+export const TemplateLavenderFields = createSimpleTemplate({ id: "template-lavender-fields", bgGradient: "bg-gradient-to-br from-purple-50 to-violet-50", borderColor: "border-purple-400", textColor: "text-purple-600", emoji: "💐" });
+export const TemplatePoppyBright = createSimpleTemplate({ id: "template-poppy-bright", bgGradient: "bg-gradient-to-br from-red-50 to-rose-50", borderColor: "border-red-600", textColor: "text-red-800", emoji: "🌺" });
+
+// Color-themed Templates
+export const TemplateCrimsonBold = createSimpleTemplate({ id: "template-crimson-bold", bgGradient: "bg-gradient-to-br from-red-50 to-rose-50", borderColor: "border-red-600", textColor: "text-red-800", emoji: "🔴" });
+export const TemplateIndigoDeep = createSimpleTemplate({ id: "template-indigo-deep", bgGradient: "bg-gradient-to-br from-indigo-50 to-blue-50", borderColor: "border-indigo-600", textColor: "text-indigo-800", emoji: "🔵" });
+export const TemplateAzureSky = createSimpleTemplate({ id: "template-azure-sky", bgGradient: "bg-gradient-to-br from-sky-50 to-blue-50", borderColor: "border-sky-500", textColor: "text-sky-700", emoji: "☁️" });
+export const TemplateSlateModern = createSimpleTemplate({ id: "template-slate-modern", bgGradient: "bg-gradient-to-br from-slate-50 to-gray-50", borderColor: "border-slate-600", textColor: "text-slate-800", emoji: "⬛" });
+export const TemplateSageNatural = createSimpleTemplate({ id: "template-sage-natural", bgGradient: "bg-gradient-to-br from-green-50 to-emerald-50", borderColor: "border-green-600", textColor: "text-green-800", emoji: "🍃" });
+export const TemplateMustardWarm = createSimpleTemplate({ id: "template-mustard-warm", bgGradient: "bg-gradient-to-br from-yellow-50 to-amber-50", borderColor: "border-yellow-600", textColor: "text-yellow-800", emoji: "🟡" });
+export const TemplateRustVintage = createSimpleTemplate({ id: "template-rust-vintage", bgGradient: "bg-gradient-to-br from-orange-50 to-red-50", borderColor: "border-orange-700", textColor: "text-orange-900", emoji: "🟤" });
+export const TemplateOliveEarthy = createSimpleTemplate({ id: "template-olive-earthy", bgGradient: "bg-gradient-to-br from-lime-50 to-green-50", borderColor: "border-lime-700", textColor: "text-lime-900", emoji: "🫒" });
+export const TemplateCreamSoft = createSimpleTemplate({ id: "template-cream-soft", bgGradient: "bg-gradient-to-br from-amber-50 to-yellow-50", borderColor: "border-amber-400", textColor: "text-amber-700", emoji: "🤍" });
+export const TemplateSandNeutral = createSimpleTemplate({ id: "template-sand-neutral", bgGradient: "bg-gradient-to-br from-stone-50 to-amber-50", borderColor: "border-stone-500", textColor: "text-stone-700", emoji: "🏖️" });
+export const TemplateChampagneElegant = createSimpleTemplate({ id: "template-champagne-elegant", bgGradient: "bg-gradient-to-br from-amber-50 to-yellow-50", borderColor: "border-amber-500", textColor: "text-amber-700", emoji: "🥂" });
+export const TemplateBlushRomantic = createSimpleTemplate({ id: "template-blush-romantic", bgGradient: "bg-gradient-to-br from-pink-50 to-rose-50", borderColor: "border-pink-400", textColor: "text-pink-600", emoji: "💗" });
+export const TemplateTerracottaWarm = createSimpleTemplate({ id: "template-terracotta-warm", bgGradient: "bg-gradient-to-br from-orange-50 to-red-50", borderColor: "border-orange-600", textColor: "text-orange-800", emoji: "🏺" });
+export const TemplatePewterSleek = createSimpleTemplate({ id: "template-pewter-sleek", bgGradient: "bg-gradient-to-br from-gray-50 to-slate-50", borderColor: "border-gray-500", textColor: "text-gray-700", emoji: "⚪" });
+export const TemplateGraphiteBold = createSimpleTemplate({ id: "template-graphite-bold", bgGradient: "bg-gradient-to-br from-gray-100 to-slate-100", borderColor: "border-gray-700", textColor: "text-gray-900", emoji: "⬛" });
+export const TemplateVanillaSweet = createSimpleTemplate({ id: "template-vanilla-sweet", bgGradient: "bg-gradient-to-br from-amber-50 to-orange-50", borderColor: "border-amber-400", textColor: "text-amber-600", emoji: "🤍" });
+export const TemplateCaramelRich = createSimpleTemplate({ id: "template-caramel-rich", bgGradient: "bg-gradient-to-br from-orange-50 to-amber-50", borderColor: "border-orange-600", textColor: "text-orange-800", emoji: "🟤" });
+export const TemplateHoneyGolden = createSimpleTemplate({ id: "template-honey-golden", bgGradient: "bg-gradient-to-br from-yellow-50 to-amber-50", borderColor: "border-yellow-600", textColor: "text-yellow-800", emoji: "🍯" });
+export const TemplateCinnamonSpice = createSimpleTemplate({ id: "template-cinnamon-spice", bgGradient: "bg-gradient-to-br from-orange-50 to-red-50", borderColor: "border-orange-700", textColor: "text-orange-900", emoji: "🟤" });
+export const TemplateMidnightLuxe = createSimpleTemplate({ id: "template-midnight-luxe", bgGradient: "bg-gradient-to-br from-gray-900 to-slate-900", borderColor: "border-blue-400", textColor: "text-blue-300", emoji: "🌙" });

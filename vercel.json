@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "http://shaadi-style-maker.vercel.app/(.*)",
+      "destination": "https://shaadi-style-maker.vercel.app/$1",
+      "permanent": true
+    },
+    {
+      "source": "https://www.shaadi-style-maker.vercel.app/(.*)",
+      "destination": "https://shaadi-style-maker.vercel.app/$1",
+      "permanent": true
+    }
+  ]
+}
